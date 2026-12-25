@@ -1,0 +1,40 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Un premio para APTRAbord</title>
+<meta name="claude:search" content="Regalo de amigo invisible online para APTRAbord. Se enchufa un cable para abrir una ceremonia de premios paródica con diploma y vales de regalo.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,900&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#dcecf7;--paper:#fff;--ink:#14263f;--sun:#f2b21b;--red:#b8323b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1c30;--paper:#1a2c47;--ink:#eef5fb}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1c30;--paper:#1a2c47;--ink:#eef5fb}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Karla,sans-serif}
+main{max-width:30rem;margin:auto;padding:2rem 1.2rem;text-align:center}
+h1,h2{font-family:Fraunces,serif;font-weight:900;line-height:1.1;margin:0 0 .6rem}h1{font-size:2.2rem}
+button{font:700 1.05rem Karla,sans-serif;background:var(--sun);color:#14263f;border:0;border-radius:2rem;padding:.9rem 1.5rem;cursor:pointer}
+.jack{display:flex;align-items:center;margin:3rem 0 2rem}
+.cable{flex:1;height:8px;background:var(--ink)}
+.plug,.socket{width:46px;height:30px;background:var(--ink);border-radius:6px}
+.plug{position:relative;transition:margin .6s}.plug:after{content:"";position:absolute;right:-18px;top:11px;width:18px;height:8px;background:var(--sun)}
+.socket{margin-left:70px;background:var(--red);transition:margin .6s}
+.on .plug{margin-right:0}.on .socket{margin-left:0}
+.diploma{background:var(--paper);border:6px double var(--sun);padding:1.8rem 1.2rem;margin-bottom:1.5rem}
+s{opacity:.65}.vale{background:var(--paper);border-left:8px solid var(--red);text-align:left;padding:.9rem 1rem;margin:.8rem 0}
+[hidden]{display:none}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<section id="intro"><h1>Tenés un premio, hagovero</h1><p>Tu amigo invisible sabe lo que pensás de lo inalámbrico. Esto funciona solo con cable.</p>
+<div class="jack" id="jack"><div class="cable"></div><div class="plug"></div><div class="socket"></div><div class="cable"></div></div>
+<button id="go">Enchufar el cable</button></section>
+<section id="gift" hidden>
+<div class="diploma"><h2>Premio Nomeolvides</h2>
+<p>Categoría: organizar premios para todos y no llevarse ninguno</p>
+<p><s>Los auriculares inalámbricos</s> (descalificados por estupidez atómica)<br><s>Un gallo de riña</s> (no presentó la documentación)</p>
+<h2>🏆 Ganás vos, APTRAbord</h2></div>
+<h2>Y el premio incluye</h2>
+<div class="vale"><b>Vale por un pisco sour</b><br>Para volver a Chile sin pagar pasaje.</div>
+<div class="vale"><b>Vale por una noche de juegos de mesa</b><br>El juego lo elegís vos. A precio chileno no prometo.</div>
+<div class="vale"><b>Vale por una queja libre</b><br>Sobre política, entrevistas o la comunidad. Se escucha entera, sin retrucar.</div>
+<p>Feliz Navidad.<br>Tu amigo invisible</p></section>
+</main><script>
+go.onclick=()=>{jack.classList.add('on');go.disabled=true;go.textContent='Conectando…';setTimeout(()=>{intro.hidden=true;gift.hidden=false;scrollTo(0,0)},1100)}
+</script></body></html>
